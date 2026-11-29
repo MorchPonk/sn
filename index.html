@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>README Atelier</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">MorchPonk / sn</p>
+        <h1>README Atelier</h1>
+      </div>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle theme">◐</button>
+    </header>
+
+    <section class="workspace">
+      <aside class="panel controls">
+        <label>GitHub username
+          <input id="username" value="MorchPonk" autocomplete="username" />
+        </label>
+
+        <label>Introduction
+          <input id="tagline" value="Developer, builder, and curious mind." />
+        </label>
+
+        <label>Bio
+          <textarea id="bio" rows="4">I create thoughtful tools and enjoy learning new technologies.</textarea>
+        </label>
+
+        <label>Skills <span>comma separated</span>
+          <input id="skills" value="JavaScript, Python, GitHub" />
+        </label>
+
+        <fieldset>
+          <legend>Sections</legend>
+          <label class="check"><input id="showStats" type="checkbox" checked /> GitHub stats</label>
+          <label class="check"><input id="showStreak" type="checkbox" checked /> Streak stats</label>
+          <label class="check"><input id="showLanguages" type="checkbox" checked /> Top languages</label>
+        </fieldset>
+
+        <div class="actions">
+          <button id="generate" type="button" class="primary">Generate</button>
+          <button id="copy" type="button">Copy markdown</button>
+          <button id="download" type="button">Download</button>
+        </div>
+        <p id="status" role="status"></p>
+      </aside>
+
+      <section class="panel preview-wrap">
+        <div class="preview-bar">
+          <span>Preview</span>
+          <span id="liveStatus">Live</span>
+        </div>
+        <article id="preview" class="preview"></article>
+      </section>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
